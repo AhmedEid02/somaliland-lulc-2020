@@ -1,3 +1,11 @@
+## Preview
+
+**LULC Map**
+![Somaliland LULC 2020](outputs/Somaliland_LULC_Map_2020_10m_FINAL2.png)
+
+**Area composition (log scale)**
+![LULC Area Log Scale](outputs/Somaliland_LULC_AreaBar_2020_logscale.png)
+
 # Land Use / Land Cover of Somaliland (2020)
 
 This mini project maps and quantifies the land use / land cover (LULC) of Somaliland using
